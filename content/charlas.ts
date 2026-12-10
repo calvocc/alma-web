@@ -55,6 +55,16 @@ export const PROXIMA: Proxima | null = null;
 
 export const CHARLAS: Charla[] = [
   {
+    slug: 'el-dia-cincuenta',
+    n: 16,
+    titulo: 'El día cincuenta',
+    bloque: 'espiritu',
+    frase: 'Dios no te pide que aprendas su idioma religioso. Él te habla en el tuyo.',
+    resumen: 'Diez días esperando, un viento, un fuego que se reparte sobre cada uno y una ciudad que entiende a Dios en su propio idioma. Y el de la fogata, por fin, de pie.',
+    textos: 'Hechos 2 · Génesis 11 · Joel 2',
+    lectura: '7 min de lectura',
+  },
+  {
     slug: 'os-conviene-que-me-vaya',
     n: 15,
     titulo: 'Os conviene que me vaya',
