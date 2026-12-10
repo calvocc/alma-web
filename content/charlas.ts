@@ -51,7 +51,13 @@ export const BLOQUES: { id: Bloque; nombre: string; etiqueta: string }[] = [
  * La charla que viene: su Antes de Alma es el único que se publica.
  * Déjala en null mientras no esté listo el Antes de Alma; la tarjeta del listado se oculta sola.
  */
-export const PROXIMA: Proxima | null = null;
+export const PROXIMA: Proxima | null = {
+  n: 17,
+  titulo: 'Un martes cualquiera',
+  textos: 'Hechos 4:23-31 · Efesios 5:15-21',
+  idea: 'El día cincuenta fueron todos llenos del Espíritu. Unas semanas después, los mismos vuelven a ser llenos. Si ya lo habían recibido, ¿por qué otra vez? ¿Y qué es estar lleno del Espíritu en un martes cualquiera, en la casa, en la oficina, en el trancón?',
+  antesDeAlma: '/antes-de-alma/charla-17.pdf',
+};
 
 export const CHARLAS: Charla[] = [
   {
@@ -63,6 +69,9 @@ export const CHARLAS: Charla[] = [
     resumen: 'Diez días esperando, un viento, un fuego que se reparte sobre cada uno y una ciudad que entiende a Dios en su propio idioma. Y el de la fogata, por fin, de pie.',
     textos: 'Hechos 2 · Génesis 11 · Joel 2',
     lectura: '7 min de lectura',
+    pintura: '/charlas/el-dia-cincuenta.webp',
+    pinturaAlt: 'Pintura a lápiz: una calle antigua llena de gente de muchos lugares, un hombre de pie en los escalones de una casa hablándoles, y el viento sacando las cortinas por una ventana',
+    pinturaCita: 'Hechos 2:6',
   },
   {
     slug: 'os-conviene-que-me-vaya',

@@ -72,9 +72,11 @@ export default function CharlasPage() {
         <section aria-labelledby="esta-semana" style={{ padding: 'clamp(20px, 3vw, 28px) var(--pad-x) 0' }}>
           <div className="wrap proxima">
             <figure className="proxima-figure">
-              {PROXIMA.pintura && (
+              {PROXIMA.pintura ? (
                 // eslint-disable-next-line @next/next/no-img-element
                 <img src={PROXIMA.pintura} alt={PROXIMA.pinturaAlt ?? ''} />
+              ) : (
+                <span className="proxima-numero lemon" aria-hidden="true">{PROXIMA.n}</span>
               )}
               <a className="btn btn-ocre proxima-descarga" href={PROXIMA.antesDeAlma} download><IconDownload size={18} /><span>DESCARGAR ANTES DE ALMA</span></a>
             </figure>
