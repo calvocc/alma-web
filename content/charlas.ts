@@ -52,14 +52,24 @@ export const BLOQUES: { id: Bloque; nombre: string; etiqueta: string }[] = [
  * Déjala en null mientras no esté listo el Antes de Alma; la tarjeta del listado se oculta sola.
  */
 export const PROXIMA: Proxima | null = {
-  n: 17,
-  titulo: 'Un martes cualquiera',
-  textos: 'Hechos 4:23-31 · Efesios 5:15-21',
-  idea: 'El día cincuenta fueron todos llenos del Espíritu. Unas semanas después, los mismos vuelven a ser llenos. Si ya lo habían recibido, ¿por qué otra vez? ¿Y qué es estar lleno del Espíritu en un martes cualquiera, en la casa, en la oficina, en el trancón?',
-  antesDeAlma: '/antes-de-alma/charla-17.pdf',
+  n: 18,
+  titulo: 'Crece, no se fabrica',
+  textos: 'Gálatas 5:16-26 · Juan 15:1-8',
+  idea: 'Casi siempre hemos oído de “los frutos del Espíritu” como una lista de cosas que un buen creyente debería tener. Pero Pablo pone dos listas una al lado de la otra y las llama muy distinto. ¿Y si el fruto no se lograra a punta de esfuerzo?',
+  antesDeAlma: '/antes-de-alma/charla-18.pdf',
 };
 
 export const CHARLAS: Charla[] = [
+  {
+    slug: 'un-martes-cualquiera',
+    n: 17,
+    titulo: 'Un martes cualquiera',
+    bloque: 'espiritu',
+    frase: 'No se trata de cuánto Espíritu tienes tú. Se trata de cuánto espacio tiene Él en ti.',
+    resumen: '¿Uno se llena del Espíritu una vez y ya? ¿Se puede vaciar? Un carro, un volante, un mapa que no queremos soltar, y lo que significa estar lleno en la casa, en el trabajo y en el trancón.',
+    textos: 'Efesios 5 · Efesios 1 · Hechos 4',
+    lectura: '6 min de lectura',
+  },
   {
     slug: 'el-dia-cincuenta',
     n: 16,
